@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Catalyst PE</title>
+  <meta name="description" content="Start a confidential conversation with Catalyst PE. We welcome inquiries from owners, intermediaries, and investors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 4fr 6fr;
+      gap: 96px;
+      align-items: start;
+    }
+
+    .contact-info {
+      position: sticky;
+      top: 88px;
+    }
+
+    .contact-points {
+      display: flex;
+      flex-direction: column;
+      margin-top: 40px;
+      padding-top: 40px;
+      border-top: 1px solid var(--rule-light);
+    }
+
+    .contact-point {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .contact-point__label {
+      font-size: 0.625rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      margin-bottom: 6px;
+    }
+
+    .contact-point__value {
+      font-size: 0.9375rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    #form-success {
+      display: none;
+      padding: 64px 0;
+      text-align: center;
+    }
+
+    #form-success h3 {
+      font-size: 1.375rem;
+      margin-bottom: 12px;
+    }
+
+    #form-success p {
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 860px) {
+      .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .contact-info { position: static; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Catalyst <span>PE</span></a>
+    <div class="nav__links">
+      <a href="investment-criteria.html" class="nav__link">Investment Criteria</a>
+      <a href="our-approach.html" class="nav__link">Our Approach</a>
+      <a href="about.html" class="nav__link">About</a>
+      <a href="for-owners.html" class="nav__link">For Owners</a>
+      <a href="for-investors.html" class="nav__link">For Investors</a>
+      <a href="insights.html" class="nav__link">Insights</a>
+      <a href="contact.html" class="nav__cta">Contact</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav__mobile">
+  <a href="investment-criteria.html" class="nav__mobile-link">Investment Criteria</a>
+  <a href="our-approach.html" class="nav__mobile-link">Our Approach</a>
+  <a href="about.html" class="nav__mobile-link">About</a>
+  <a href="for-owners.html" class="nav__mobile-link">For Owners</a>
+  <a href="for-investors.html" class="nav__mobile-link">For Investors</a>
+  <a href="insights.html" class="nav__mobile-link">Insights</a>
+  <a href="contact.html" class="nav__mobile-cta">Contact</a>
+</div>
+
+<div class="page-top">
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero__label">Contact</div>
+      <h1>Start the Conversation</h1>
+      <p class="page-hero__sub">We welcome confidential conversations with owners, intermediaries, and investors aligned with our focus.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Left: Info -->
+        <div class="contact-info">
+          <div class="section-label">Reach Out</div>
+          <h2 style="margin-bottom: 20px;">Direct, confidential, and no-pressure.</h2>
+          <p style="margin-bottom: 16px;">If you own, advise, or invest in a service business that may benefit from stronger operating structure, reach out. Early conversations are exploratory, direct, and confidential.</p>
+          <p>There is no commitment required to start a conversation. We respond to all serious inquiries promptly.</p>
+
+          <div class="contact-points">
+            <div class="contact-point">
+              <div class="contact-point__label">For Owners</div>
+              <div class="contact-point__value">Considering succession, transition, or the next stage of your business</div>
+            </div>
+            <div class="contact-point">
+              <div class="contact-point__label">For Advisors &amp; Intermediaries</div>
+              <div class="contact-point__value">Have a client who may be a fit for our acquisition model</div>
+            </div>
+            <div class="contact-point">
+              <div class="contact-point__label">For Investors &amp; Lenders</div>
+              <div class="contact-point__value">Interested in a disciplined Micro-PE model built on structural value creation</div>
+            </div>
+          </div>
+
+          <p style="margin-top: 32px; font-size: 0.8125rem; color: var(--text-light);">Confidentiality and discretion are respected from the first conversation.</p>
+        </div>
+
+        <!-- Right: Form -->
+        <div>
+          <form class="form" id="contact-form" action="#" method="post" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name <span style="color:var(--accent-mid)">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Company or firm" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email <span style="color:var(--accent-mid)">*</span></label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(000) 000-0000" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiry-type">Nature of Inquiry</label>
+              <select id="inquiry-type" name="inquiry_type">
+                <option value="" disabled selected>Select one</option>
+                <option value="owner">Business Owner — Considering Sale or Transition</option>
+                <option value="advisor">Advisor / Intermediary — Potential Referral</option>
+                <option value="investor">Investor or Lender — Partnership</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span style="color:var(--accent-mid)">*</span></label>
+              <textarea id="message" name="message" placeholder="Tell us about your situation or what you'd like to discuss." required></textarea>
+            </div>
+
+            <p class="form-note">All inquiries are handled with full confidentiality.</p>
+
+            <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center; padding:15px 28px; margin-top:4px; font-size:0.9375rem;">Send Inquiry</button>
+          </form>
+
+          <div id="form-success">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" style="margin:0 auto 20px;">
+              <circle cx="22" cy="22" r="20" stroke="var(--accent-mid)" stroke-width="1.5"/>
+              <path d="M13 22l6.5 6.5 12-12" stroke="var(--accent-mid)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>Message received.</h3>
+            <p>Thank you for reaching out. We will be in touch shortly.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- What happens next -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section-label section-label--white">What Happens Next</div>
+      <h2 style="color:var(--text-white); max-width:480px; margin-bottom: 52px;">A clear, low-friction process.</h2>
+
+      <div class="ruled-list ruled-list--dark">
+        <div class="ruled-item">
+          <div class="ruled-item__num">01</div>
+          <div class="ruled-item__content">
+            <div class="ruled-item__title">We respond promptly</div>
+            <p class="ruled-item__text">We review every inquiry and respond to all serious conversations within one to two business days.</p>
+          </div>
+        </div>
+        <div class="ruled-item">
+          <div class="ruled-item__num">02</div>
+          <div class="ruled-item__content">
+            <div class="ruled-item__title">An exploratory call</div>
+            <p class="ruled-item__text">We start with a direct, informal conversation to understand the situation and determine if there is a real fit.</p>
+          </div>
+        </div>
+        <div class="ruled-item">
+          <div class="ruled-item__num">03</div>
+          <div class="ruled-item__content">
+            <div class="ruled-item__title">Clear next steps</div>
+            <p class="ruled-item__text">If there is a fit, we move with clarity. If there is not, we tell you directly. No open-ended follow-up loops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">Catalyst PE</div>
+        <p class="footer__tagline">We acquire service businesses and increase value by reducing founder dependence.</p>
+      </div>
+      <div>
+        <div class="footer__nav-title">Company</div>
+        <div class="footer__nav-links">
+          <a href="about.html" class="footer__nav-link">About</a>
+          <a href="our-approach.html" class="footer__nav-link">Our Approach</a>
+          <a href="insights.html" class="footer__nav-link">Insights</a>
+          <a href="contact.html" class="footer__nav-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__nav-title">For You</div>
+        <div class="footer__nav-links">
+          <a href="for-owners.html" class="footer__nav-link">For Owners</a>
+          <a href="for-investors.html" class="footer__nav-link">For Investors</a>
+          <a href="investment-criteria.html" class="footer__nav-link">Investment Criteria</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy">© 2025 Catalyst PE. All rights reserved.</div>
+      <div class="footer__legal-links">
+        <a href="#" class="footer__legal-link">Privacy Policy</a>
+        <a href="#" class="footer__legal-link">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
